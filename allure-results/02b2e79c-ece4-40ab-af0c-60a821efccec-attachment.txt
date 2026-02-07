@@ -1,0 +1,1 @@
+alert text: Do you confirm action?

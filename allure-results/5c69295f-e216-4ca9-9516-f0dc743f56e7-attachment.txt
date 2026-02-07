@@ -1,0 +1,2 @@
+alert text: Please enter your name
+Result text: You entered nik prompt
