@@ -1,6 +1,6 @@
 import {test, expect} from '@playwright/test';
 
-test('verify that checkboxxess',async ({page})=>{
+test('verify that checkboxxess', {tag: "@PlaywrightWithJenkins"} ,async ({page})=>{
     
     await page.goto('https://testautomationpractice.blogspot.com/?m=1');
 
@@ -17,7 +17,7 @@ test('verify that checkboxxess',async ({page})=>{
     await page.waitForTimeout(5000);
 })
 
-test('verify that checkboxxess using elements for loop',async ({page})=>{
+test('verify that checkboxxess using elements for loop' ,{tag: "@PlaywrightWithJenkins"} ,async ({page})=>{
     
     await page.goto('https://testautomationpractice.blogspot.com/?m=1');
 
@@ -32,7 +32,7 @@ test('verify that checkboxxess using elements for loop',async ({page})=>{
     }
 
     for(const day of allDays){
-        expect(await day.isChecked()).toBeFalsy();
+        expect(await day.isChecked()).toBeTruthy();
     }
 
     // for(let i=0; i<allDays.length;i++){

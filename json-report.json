@@ -11,7 +11,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 1
+      "actualWorkers": 2
     },
     "preserveOutput": "always",
     "reporter": [
@@ -47,7 +47,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 2
         },
         "id": "chromium",
         "name": "chromium",
@@ -62,7 +62,7 @@
     "shard": null,
     "tags": [],
     "updateSnapshots": "missing",
-    "updateSourceMethod": "3way",
+    "updateSourceMethod": "patch",
     "version": "1.57.0",
     "workers": 3,
     "webServer": null
@@ -77,7 +77,9 @@
         {
           "title": "verify that checkboxxess",
           "ok": true,
-          "tags": [],
+          "tags": [
+            "PlaywrightWithJenkins"
+          ],
           "tests": [
             {
               "timeout": 60000,
@@ -90,12 +92,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 10584,
+                  "duration": 13217,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-02-02T19:38:10.694Z",
+                  "startTime": "2026-02-11T19:13:06.287Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -107,15 +109,51 @@
           "file": "checkBoxtests.spec.ts",
           "line": 3,
           "column": 1
+        },
+        {
+          "title": "verify that checkboxxess using elements for loop",
+          "ok": true,
+          "tags": [
+            "PlaywrightWithJenkins"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 13935,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-02-11T19:13:06.244Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55231d6dd832ce73f255-abcd60bb5414c71bf80b",
+          "file": "checkBoxtests.spec.ts",
+          "line": 20,
+          "column": 1
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-02-02T19:38:08.946Z",
-    "duration": 13145.538999999999,
-    "expected": 1,
+    "startTime": "2026-02-11T19:13:04.029Z",
+    "duration": 17713.968,
+    "expected": 2,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0

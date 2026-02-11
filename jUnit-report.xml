@@ -1,6 +1,8 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="13.145539">
-<testsuite name="checkBoxtests.spec.ts" timestamp="2026-02-02T19:38:09.866Z" hostname="chromium" tests="1" failures="0" skipped="0" time="10.584" errors="0">
-<testcase name="verify that checkboxxess" classname="checkBoxtests.spec.ts" time="10.584">
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="17.713968">
+<testsuite name="checkBoxtests.spec.ts" timestamp="2026-02-11T19:13:04.701Z" hostname="chromium" tests="2" failures="0" skipped="0" time="27.152" errors="0">
+<testcase name="verify that checkboxxess" classname="checkBoxtests.spec.ts" time="13.217">
+</testcase>
+<testcase name="verify that checkboxxess using elements for loop" classname="checkBoxtests.spec.ts" time="13.935">
 </testcase>
 </testsuite>
 </testsuites>
